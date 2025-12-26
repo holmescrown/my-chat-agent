@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "my-chat-agent",
+  "main": "src/server.ts",
+  "compatibility_date": "2024-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "ai": {
+    "binding": "AI"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "chat-db",
+      "database_id": "f651376b-d76e-4d93-a04f-b49edaa02560"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
